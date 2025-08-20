@@ -24,8 +24,7 @@ build.gradle                                # Configuración del proyecto
 
 1. Clona este repositorio o descarga el ZIP.  
    ```bash
-   git clone https://github.com/tuusuario/conversor_monedas.git
-   cd conversor_monedas
+   https://github.com/alexmillo/conversor_monedas.git
    ```
 
 2. Asegúrate de tener instalado **Java 11+** y **Gradle**.  
@@ -57,4 +56,4 @@ Ingrese cantidad en USD: 10
 [ExchangeRate.host](https://exchangerate.host) - API gratuita para tasas de cambio.
 
 ---
-✍️ Desarrollado como parte de un desafío de programación en Java.
+✍️ Desarrollado como parte del Challenge Conversor de Monedas.
